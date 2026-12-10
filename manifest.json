@@ -1,21 +1,10 @@
 {
-  "version": "0.2.9",
+  "version": "0.3.0",
   "min_version": "0.2.9",
   "channel": "stable",
-  "issued": "2026-12-10T01:43:02Z",
+  "issued": "2026-12-10T05:03:23Z",
   "killed": false,
   "killed_versions": [],
   "download_url": "https://github.com/AndreiMuraro/UniCtrl-releases",
-  "platforms": {
-    "linux-x86_64": {
-      "url": "https://raw.githubusercontent.com/AndreiMuraro/UniCtrl-releases/main/bin/unictrl-0.2.9-linux-x86_64",
-      "sha256": "1c7a34adfa9c2dd078216da8da89a15c8f17dc1faf545e5b62838667ee1caa08",
-      "size": 1852176
-    },
-    "windows-x86_64": {
-      "url": "https://raw.githubusercontent.com/AndreiMuraro/UniCtrl-releases/main/bin/unictrl-0.2.9-windows-x86_64.exe",
-      "sha256": "933892d39a3ec44aabf0edf9c6a0444b2f39ce47a46df0c695d7a449aa1cced2",
-      "size": 1738752
-    }
-  }
+  "platforms": {}
 }
