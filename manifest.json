@@ -1,21 +1,21 @@
 {
-  "version": "0.2.7",
-  "min_version": "0.2.7",
+  "version": "0.2.8",
+  "min_version": "0.2.8",
   "channel": "stable",
-  "issued": "2026-12-09T23:43:16Z",
+  "issued": "2026-12-10T01:23:23Z",
   "killed": false,
   "killed_versions": [],
   "download_url": "https://github.com/AndreiMuraro/UniCtrl-releases",
   "platforms": {
     "linux-x86_64": {
-      "url": "https://raw.githubusercontent.com/AndreiMuraro/UniCtrl-releases/main/bin/unictrl-0.2.7-linux-x86_64",
-      "sha256": "451df8dd3868b974f1c5dbe8b22dcf9117fa0bf0348656e9f9c59addc5d0a83f",
-      "size": 1766096
+      "url": "https://raw.githubusercontent.com/AndreiMuraro/UniCtrl-releases/main/bin/unictrl-0.2.8-linux-x86_64",
+      "sha256": "3f6c4245e77bacbe1e3bef79adefda6a46073f1c6bc7c782ded0e246778896d8",
+      "size": 1852176
     },
     "windows-x86_64": {
-      "url": "https://raw.githubusercontent.com/AndreiMuraro/UniCtrl-releases/main/bin/unictrl-0.2.7-windows-x86_64.exe",
-      "sha256": "52d7f2c3fad8d1a228ccc5d2a9e695d5d5e8392245188bfa4669908f79d0bc74",
-      "size": 1671168
+      "url": "https://raw.githubusercontent.com/AndreiMuraro/UniCtrl-releases/main/bin/unictrl-0.2.8-windows-x86_64.exe",
+      "sha256": "8ab63ee973ff534eccb64030434a6573db9edf4459d444eb0eb381257c4461cb",
+      "size": 1738240
     }
   }
 }
